@@ -4,9 +4,9 @@
     {
       "capability": "code",
       "source": "src/ identical to this project's template except src/start.ts Supabase auth attacher; home page is the blank placeholder",
-      "outcome": "nothing to port; no pages exist in the archive",
-      "status": "pending",
-      "next_action": "user to supply the screenshot or a newer export"
+      "outcome": "built RDX Player from the owner prompt (home, admin login, admin dashboard) on TanStack Start",
+      "status": "verified",
+      "next_action": "none"
     },
     {
       "capability": "schema",
@@ -20,14 +20,14 @@
       "source": "media rows, no export attached",
       "outcome": "migrate",
       "status": "pending",
-      "next_action": "request CSV/JSON export of media table"
+      "next_action": "owner re-adds media through the admin dashboard or supplies an export"
     },
     {
       "capability": "auth identities",
       "source": "no sign-in or sign-up code in archive",
-      "outcome": "none detected",
-      "status": "pending",
-      "next_action": "confirm with user whether the old project had user accounts"
+      "outcome": "single shared admin login via server secrets and cookie session; no user accounts",
+      "status": "verified",
+      "next_action": "none"
     },
     {
       "capability": "authorization",
@@ -67,15 +67,15 @@
     {
       "capability": "secrets",
       "source": ".env held only source Cloud project identifiers (excluded, not copied)",
-      "outcome": "replaced by this project's Cloud config",
-      "status": "not_applicable",
+      "outcome": "ADMIN_USERNAME, ADMIN_PASSWORD, SESSION_SECRET stored as project secrets",
+      "status": "verified",
       "next_action": "none"
     },
     {
       "capability": "dependencies",
       "source": "framer-motion (unused in code)",
-      "outcome": "skip until a page uses it",
-      "status": "accepted",
+      "outcome": "framer-motion installed and used",
+      "status": "verified",
       "next_action": "none"
     },
     {

@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Admin access is a single shared login checked on the server against the `ADMIN_USERNAME` / `ADMIN_PASSWORD` secrets, kept in an encrypted httpOnly cookie session (`src/lib/admin-session.server.ts`). Why: the owner wants username + password only, no accounts.
+- Media writes go through server functions that call `requireAdmin()` and then the service-role client; the `media` table stays read-only to browsers. Why: the admin is not a database user, so RLS cannot identify them.
+- Player state, search text and type filter on `/` live in URL search params (`play`, `q`, `type`). Why: shareable links to a playing item.
+- Next.js/Vercel were requested but the project runs on TanStack Start with Lovable hosting. Why: the only supported stack here.
